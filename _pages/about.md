@@ -32,6 +32,17 @@ My research interests include machine learning, digital signal processing, wirel
 <a id="publications"></a>Publications  
 =========== 
 
+
+### &nbsp; Conference Papers  
+
+1. [**UAQB: Utility-Aware Quantization Bottleneck for Private Split VLM Inference**](https://openreview.net/forum?id=f8HuMKzsHf)  
+**Fan Yang**, Ben Liang, Yahia A. Eldemerdash Ahmed, Ho Ting Cheng 
+*International Conference on Learning Representations (ICLR), 2027*
+
+1. [**Nonlinear HPA Impact on Artificial Noise Aided MISO Secure Systems**](https://ieeexplore.ieee.org/document/9500801)  
+**Fan Yang**, Kai Zhang, Yongzhi Zhai, Yuhan Dong  
+*IEEE International Conference on Communications (ICC), 2021*
+
 ### &nbsp; Journal Papers
 1. [**Physical-Layer Security for Indoor VLC Wiretap Systems Under Multipath Reflections**](https://ieeexplore.ieee.org/abstract/document/9834293)  
 **Fan Yang**, Jingjing Wang, Yuhan Dong  
@@ -45,10 +56,6 @@ My research interests include machine learning, digital signal processing, wirel
 **Fan Yang**, Kai Zhang, Yongzhi Zhai, Jinguo Quan, Yuhan Dong  
 *Journal of Lightwave Technology (JLT), 2021*
 
-### &nbsp; Conference Papers  
-1. [**Nonlinear HPA Impact on Artificial Noise Aided MISO Secure Systems**](https://ieeexplore.ieee.org/document/9500801)  
-**Fan Yang**, Kai Zhang, Yongzhi Zhai, Yuhan Dong  
-*IEEE International Conference on Communications (ICC), 2021*
 
 &nbsp;
 
