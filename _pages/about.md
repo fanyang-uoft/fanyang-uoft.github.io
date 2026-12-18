@@ -36,7 +36,7 @@ My research interests include machine learning, digital signal processing, wirel
 ### &nbsp; Conference Papers  
 
 1. [**UAQB: Utility-Aware Quantization Bottleneck for Private Split VLM Inference**](https://openreview.net/forum?id=f8HuMKzsHf)  
-**Fan Yang**, Ben Liang, Yahia A. Eldemerdash Ahmed, Ho Ting Cheng 
+**Fan Yang**, Ben Liang, Yahia A. Eldemerdash Ahmed, Ho Ting Cheng   
 *International Conference on Learning Representations (ICLR), 2027*
 
 1. [**Nonlinear HPA Impact on Artificial Noise Aided MISO Secure Systems**](https://ieeexplore.ieee.org/document/9500801)  
