@@ -100,5 +100,4 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>-->
 
 <div style="max-width:512px;margin:1.5em auto 0;">
   <script async src="https://ovm-geocheck.trusting-collarbone.workers.dev/widget.js?v=4" data-site="homepage" data-days="all" data-referrers="true" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <noscript><img src="https://ovm-geocheck.trusting-collarbone.workers.dev/api/sites/homepage/visit.gif" width="1" height="1" alt="" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
 </div>
