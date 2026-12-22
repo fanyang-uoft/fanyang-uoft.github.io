@@ -79,9 +79,9 @@ The [PDF](/files/CV_Fan_Yang.pdf) version of my curriculum vitae as of June 2024
 &nbsp;
 
 ***
-<!-- 
+ 
 <!-- Default Statcounter code for Homepage https://fanyang-uoft.github.io/ -->
-<script type="text/javascript">
+<!--<script type="text/javascript">
 var sc_project=13382972; 
 var sc_invisible=0; 
 var sc_security="8c65158f"; 
@@ -92,8 +92,8 @@ document.write("<sc"+"ript type='text/javascript' src='" + scJsHost+
 <noscript><div class="statcounter"><a title="Web Analytics"
 href="https://statcounter.com/" target="_blank"><img class="statcounter"
 src="https://c.statcounter.com/13382972/0/8c65158f/0/" alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>-->
 <!-- End of Statcounter Code -->
--->
+
 
 <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=d1d1d1&w=512&t=n&d=BIeknCqU8SqESkXsWA8swfxV1iJbGDBQnTB0JVLfiNM&co=ffffff&ct=000000&cmo=ff7c00&cmn=ff7c00'></script>
