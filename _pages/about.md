@@ -74,7 +74,7 @@ My research interests include machine learning, digital signal processing, wirel
 <a id="cv"></a>CV  
 =========== 
 
-The [PDF](/files/CV_Fan_Yang.pdf) version of my curriculum vitae as of June 2024
+The [PDF](/files/CV_Fan_Yang.pdf) version of my curriculum vitae as of December 2026
 
 &nbsp;
 
