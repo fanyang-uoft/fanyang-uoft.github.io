@@ -96,7 +96,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>-->
 <!-- End of Statcounter Code -->
 
 
-<script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=d1d1d1&w=512&t=n&d=BIeknCqU8SqESkXsWA8swfxV1iJbGDBQnTB0JVLfiNM&co=ffffff&ct=000000&cmo=ff7c00&cmn=ff7c00'></script>
+<!-- <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=d1d1d1&w=512&t=n&d=BIeknCqU8SqESkXsWA8swfxV1iJbGDBQnTB0JVLfiNM&co=ffffff&ct=000000&cmo=ff7c00&cmn=ff7c00'></script> -->
 
 <div style="max-width:512px;margin:1.5em auto 0;">
   <script async src="https://ovm-geocheck.trusting-collarbone.workers.dev/widget.js?v=4" data-site="homepage" data-days="all" data-referrers="true" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
