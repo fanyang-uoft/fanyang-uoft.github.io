@@ -98,11 +98,6 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>-->
 
 <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=d1d1d1&w=512&t=n&d=BIeknCqU8SqESkXsWA8swfxV1iJbGDBQnTB0JVLfiNM&co=ffffff&ct=000000&cmo=ff7c00&cmn=ff7c00'></script>
 
-<div style="text-align:center;">
-  <small><a href="https://mapmyvisitors.com/web/1c8kw" rel="noreferrer">MapMyVisitors</a></small>
-</div>
-
-<div style="max-width:512px;margin:1.5em auto 0;text-align:center;">
-  <script async src="https://ovm-geocheck.trusting-collarbone.workers.dev/widget.js?v=2" data-site="homepage" data-days="30" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <small><a href="https://ovm-geocheck.trusting-collarbone.workers.dev/dashboard?site=homepage" rel="noreferrer">OpenVisitorMap</a> · Last 30 days</small>
+<div style="max-width:512px;margin:1.5em auto 0;">
+  <script async src="https://ovm-geocheck.trusting-collarbone.workers.dev/widget.js?v=3" data-site="homepage" data-days="all" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </div>
